@@ -38,6 +38,14 @@ config
 
 La aplicación utiliza PostgreSQL.
 
+Levantar la base de datos:
+
+```bash
+docker compose up -d
+```
+
+Luego de levantarla correr el script de resources *script/Script.create.sql*
+
 ---
 
 ## Ejecutar la aplicación
@@ -76,6 +84,11 @@ Las pruebas fueron desarrolladas utilizando:
 - JUnit 5
 - Mockito
 
+Para ejecutarlas:
+
+```bash
+mvn test
+```
 ---
 
 ## Swagger
